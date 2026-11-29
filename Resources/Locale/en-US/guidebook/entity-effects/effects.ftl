@@ -561,3 +561,10 @@ entity-effect-guidebook-make-trap-in-container =
         [1] Traps
         *[other] traps
     } the metabolizer inside a { $entityname }
+
+
+entity-effect-guidebook-recharge-battery =
+    { $chance ->
+        [1] Recharges
+        *[other] recharge
+    } internal batteries by { $amount } J
