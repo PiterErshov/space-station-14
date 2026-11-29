@@ -478,3 +478,4 @@
     sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi
   - type: Item
     sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi
+  # Ported from tgstation ($tgSha) - AGPL-3.0

@@ -329,3 +329,4 @@
   metamorphicMaxFillLevels: 5
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
+  # Ported from tgstation ($tgSha) - AGPL-3.0
