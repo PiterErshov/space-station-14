@@ -302,3 +302,32 @@
   physicalDesc: reagent-physical-desc-fizzy
   flavor: metallic
   color: "#66538F"
+
+
+# Ported from tgstation (drink_reagents.dm#L1343) - AGPL-3.0
+- type: reagent
+  id: TLetter
+  name: reagent-name-t-letter
+  parent: BaseSoda
+  desc: reagent-desc-t-letter
+  physicalDesc: reagent-physical-desc-fizzy
+  flavor: sodacitrus
+  color: "#583d09"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+      - !type:SetStatusEffectMinDuration
+        effectProto: StatusEffectMuted
+        minDuration: 60
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 15
+        type: Remove
+      - !type:HealthChange
+        probability: 0.25
+        damage:
+          types:
+            Poison: -5

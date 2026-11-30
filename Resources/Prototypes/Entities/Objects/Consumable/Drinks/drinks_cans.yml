@@ -462,3 +462,21 @@
     tags:
     - Wine
     - DrinkCan
+
+
+# Ported from tgstation (drink_reagents.dm#L1343) - AGPL-3.0
+- type: entity
+  parent: DrinkCanBaseFull
+  id: DrinkTLetterCan
+  name: T can
+  description: You expected to find this in a soup, but this is fine too.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: TLetter
+        Quantity: 30
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi
