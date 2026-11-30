@@ -638,3 +638,20 @@
     localizedLabel: reagent-name-sake
   - type: Sprite
     sprite: Objects/Consumable/Drinks/sakebottle.rsi
+
+# Ported from tgstation (impure_toxin_reagents.dm) - AGPL-3.0
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: DrinkMethanolBottle
+  name: methanol bottle
+  description: A light, colourless liquid with a distinct smell. Ingestion can lead to blindness.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Methanol
+        Quantity: 30
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
