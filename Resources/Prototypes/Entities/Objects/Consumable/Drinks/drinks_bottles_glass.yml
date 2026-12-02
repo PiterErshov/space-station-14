@@ -638,3 +638,20 @@
     localizedLabel: reagent-name-sake
   - type: Sprite
     sprite: Objects/Consumable/Drinks/sakebottle.rsi
+
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: MineSalveBottle
+  name: miner's salve bottle
+  description: A small bottle of thick miner's salve for treating bruises and burns.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: MineSalve
+        Quantity: 30
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/lithiumflask.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/lithiumflask.rsi
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
