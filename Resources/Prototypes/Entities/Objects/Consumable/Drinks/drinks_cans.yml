@@ -462,3 +462,20 @@
     tags:
     - Wine
     - DrinkCan
+
+- type: entity
+  parent: DrinkCanBaseFull
+  id: DrinkGreyBullCan
+  name: Grey Bull can
+  description: Grey Bull, it gives you gloves!
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: GreyBull
+        Quantity: 20
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/energy_drink.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/energy_drink.rsi
+  # Ported from tgstation (code/modules/reagents/reagent_containers/cups/soda.dm @ 6a384bfb58) - AGPL-3.0

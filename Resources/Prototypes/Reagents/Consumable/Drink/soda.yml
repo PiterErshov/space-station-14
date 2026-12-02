@@ -302,3 +302,39 @@
   physicalDesc: reagent-physical-desc-fizzy
   flavor: metallic
   color: "#66538F"
+
+- type: reagent
+  id: GreyBull
+  name: reagent-name-grey-bull
+  parent: BaseSoda
+  desc: reagent-desc-grey-bull
+  physicalDesc: reagent-physical-desc-carbonated-oil
+  flavor: sodacitrus
+  color: "#EEFF00"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+      - !type:GrantShockImmunity
+        duration: 5
+      - !type:Jitter
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 2
+        type: Remove
+      - !type:Drunk
+        boozePower: 5
+      - !type:AdjustTemperature
+        conditions:
+        - !type:TemperatureCondition
+          min: 310.15
+        amount: -15000
+  metamorphicSprite:
+    sprite: Objects/Consumable/Drinks/space_mountain_wind_glass.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/drinks/drink_reagents.dm @ 6a384bfb58) - AGPL-3.0

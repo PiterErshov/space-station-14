@@ -561,3 +561,9 @@ entity-effect-guidebook-make-trap-in-container =
         [1] Traps
         *[other] traps
     } the metabolizer inside a { $entityname }
+
+entity-effect-guidebook-grant-shock-immunity =
+    { $chance ->
+        [1] Grants
+        *[other] grant
+    } shock immunity for { $time } seconds
