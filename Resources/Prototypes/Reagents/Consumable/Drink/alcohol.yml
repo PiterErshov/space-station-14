@@ -2281,3 +2281,42 @@
         - !type:MetabolizerTypeCondition
           type: [Dwarf]
           inverted: true
+
+- type: reagent
+  id: EntropicBrew
+  name: reagent-name-entropic-brew
+  parent: BaseAlcohol
+  desc: reagent-desc-entropic-brew
+  physicalDesc: reagent-physical-desc-strong-smelling
+  flavor: bitter
+  color: "#294021"
+  metamorphicSprite:
+    sprite: Objects/Consumable/Drinks/absintheglass.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 4
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+  metabolisms:
+    Digestion:
+      metabolites:
+        Ethanol: 0.4
+      effects:
+      - !type:Drunk
+        boozePower: 8
+      - !type:Vomit
+        conditions:
+        - !type:ReagentCondition
+          reagent: EntropicBrew
+          max: 44
+        probability: 0.25
+      - !type:PopupMessage
+        conditions:
+        - !type:ReagentCondition
+          reagent: EntropicBrew
+          min: 44
+        type: Local
+        visualType: MediumCaution
+        messages:
+        - entropic-brew-apathy-effect
+        probability: 0.25
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/drinks/alcohol_reagents.dm @ 6a384bfb58) - AGPL-3.0

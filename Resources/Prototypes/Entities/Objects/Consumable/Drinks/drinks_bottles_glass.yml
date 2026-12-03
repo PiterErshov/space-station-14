@@ -660,6 +660,11 @@
   id: ZombiePowderBottle
   name: zombie powder bottle
   description: A strong neurotoxin that puts the patient into a death-like state.
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: DrinkEntropicBrewBottle
+  name: entropic brew bottle
+  description: Beyond foul. This fluid is an affront to the very concept of ordered beauty.
   components:
   - type: Solution
     solution:
@@ -681,3 +686,10 @@
   # Ported from tgstation (code/modules/reagents/chemistry/reagents/medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
   # Ported from tgstation (code/modules/reagents/chemistry/reagents/food_reagents.dm @ 6a384bfb58) - AGPL-3.0
   # Ported from tgstation (code/modules/reagents/chemistry/reagents/toxin_reagents.dm @ 6a384bfb58) - AGPL-3.0
+      - ReagentId: EntropicBrew
+        Quantity: 60
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/absinthebottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/absinthebottle.rsi
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/drinks/alcohol_reagents.dm @ 6a384bfb58) - AGPL-3.0
