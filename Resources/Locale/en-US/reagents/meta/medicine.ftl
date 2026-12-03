@@ -166,3 +166,7 @@ reagent-desc-heparin = Commonly used as an anticoagulant medication. Causes bloo
 
 reagent-name-ignisol = ignisol
 reagent-desc-ignisol = A volatile medicinal extract that treats frostbite by rapidly raising body temperature. Highly flammable and can cause overheating when overdosed.
+
+reagent-name-penthrite = Penthrite
+reagent-desc-penthrite = An expensive medicine that aids with pumping blood around the body even without a heart, and prevents the heart from slowing down.
+penthrite-heart-beating-effect = Your body is trying to give up, but your heart is still beating!

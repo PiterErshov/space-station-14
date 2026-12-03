@@ -638,3 +638,20 @@
     localizedLabel: reagent-name-sake
   - type: Sprite
     sprite: Objects/Consumable/Drinks/sakebottle.rsi
+
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: PenthriteBottle
+  name: penthrite bottle
+  description: An expensive medicine that aids with pumping blood around the body and stabilizes critical patients.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Penthrite
+        Quantity: 60
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/lithiumflask.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/lithiumflask.rsi
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/cat2_medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0

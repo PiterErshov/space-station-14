@@ -1,0 +1,46 @@
+NOTICE
+======
+
+This project is a standalone public fork of Space Station 14 (D13, ADR-0002).
+It contains code ported from tgstation. Redistribution is offered under the terms below.
+
+1. Fork code
+------------
+License: MIT.
+Files written for this fork keep an `SPDX-License-Identifier: MIT` header and do not
+depend on ported code. MIT text and copyright notices are inherited from the fork base:
+Space Station 14, Copyright (c) Space Wizards Federation,
+https://github.com/space-wizards/space-station-14
+
+2. Ported code
+--------------
+License: GNU Affero General Public License v3.0 (AGPL-3.0), full text in LICENSE.
+Source: tgstation, https://github.com/tgstation/tgstation
+Copyright (c) /tg/station contributors.
+
+Every ported file carries a header with the upstream path, for example:
+
+    // SPDX-License-Identifier: AGPL-3.0-only
+    // Ported from tgstation/tgstation: code/modules/reagents/chemistry/reagents/toxin.dm
+    // Copyright (c) /tg/station contributors (AGPL-3.0)
+    // Distributed under the GNU Affero General Public License v3.0. See LICENSE.
+
+Template: ported-file-header.txt in this directory.
+
+3. Assets
+---------
+License: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0).
+Attribution is recorded per asset in the `meta.json` next to the asset. Sources: Space
+Station 14 and tgstation. Assets keep their upstream licence; the AGPL-3.0 of the code
+does not relicense them.
+
+4. Network use (AGPL-3.0 section 13)
+------------------------------------
+Anyone running a public server on a modified version must offer the Corresponding Source
+of the exact running version to every user interacting with it over the network.
+The offer is published on the server site and in the in-game "About" screen.
+Template and checklist: source-offer.md in this directory.
+
+5. Upstream
+-----------
+Ported code is not submitted to space-station-14 and is not offered upstream.

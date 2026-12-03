@@ -1652,3 +1652,64 @@
       - !type:Flammable
         multiplier: 0.1
       - !type:Ignite
+
+- type: reagent
+  id: Penthrite
+  name: reagent-name-penthrite
+  group: Medicine
+  desc: reagent-desc-penthrite
+  physicalDesc: reagent-physical-desc-translucent
+  flavor: medicine
+  color: "#F5F5F5"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:EvenHealthChange
+        conditions:
+        - !type:MobStateCondition
+          mobstate: Critical
+        damage:
+          Brute: -2
+          Burn: -2
+          Toxin: -2
+          Airloss: -6
+      - !type:Jitter
+        conditions:
+        - !type:MobStateCondition
+          mobstate: Critical
+      - !type:PopupMessage
+        conditions:
+        - !type:MobStateCondition
+          mobstate: Critical
+        type: Local
+        visualType: LargeCaution
+        messages:
+        - penthrite-heart-beating-effect
+        probability: 0.2
+      - !type:StaminaDamage
+        conditions:
+        - !type:ReagentCondition
+          reagent: Penthrite
+          min: 50
+        damage: 15
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: Penthrite
+          min: 50
+        damage:
+          types:
+            Asphyxiation: 10
+            Blunt: 5
+    Digestion:
+      effects:
+      - !type:EvenHealthChange
+        conditions:
+        - !type:MobStateCondition
+          mobstate: Critical
+        damage:
+          Brute: -2
+          Burn: -2
+          Toxin: -2
+          Airloss: -6
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/cat2_medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
