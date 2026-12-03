@@ -638,3 +638,20 @@
     localizedLabel: reagent-name-sake
   - type: Sprite
     sprite: Objects/Consumable/Drinks/sakebottle.rsi
+
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: DrinkEntropicBrewBottle
+  name: entropic brew bottle
+  description: Beyond foul. This fluid is an affront to the very concept of ordered beauty.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: EntropicBrew
+        Quantity: 60
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/absinthebottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/absinthebottle.rsi
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/drinks/alcohol_reagents.dm @ 6a384bfb58) - AGPL-3.0
