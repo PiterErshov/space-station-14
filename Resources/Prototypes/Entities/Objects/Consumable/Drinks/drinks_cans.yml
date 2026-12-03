@@ -475,6 +475,9 @@
   id: DrinkTLetterCan
   name: T can
   description: You expected to find this in a soup, but this is fine too.
+  id: DrinkGreyBullCan
+  name: Grey Bull can
+  description: Grey Bull, it gives you gloves!
   components:
   - type: Solution
     solution:
@@ -487,3 +490,10 @@
   - type: Item
     sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi
   # Ported from tgstation ($tgSha) - AGPL-3.0
+      - ReagentId: GreyBull
+        Quantity: 20
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/energy_drink.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/energy_drink.rsi
+  # Ported from tgstation (code/modules/reagents/reagent_containers/cups/soda.dm @ 6a384bfb58) - AGPL-3.0

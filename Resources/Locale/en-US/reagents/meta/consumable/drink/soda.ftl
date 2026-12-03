@@ -62,3 +62,7 @@ reagent-desc-volt-energy = An artificially coloured and flavoured electric energ
 
 reagent-name-t-letter = T
 reagent-desc-t-letter = You expected to find this in a soup, but this is fine too.
+
+reagent-name-grey-bull = Grey Bull
+reagent-desc-grey-bull = Grey Bull, it gives you gloves!
+reagent-physical-desc-carbonated-oil = carbonated oil

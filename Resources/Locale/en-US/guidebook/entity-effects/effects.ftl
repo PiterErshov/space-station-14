@@ -568,3 +568,8 @@ entity-effect-guidebook-recharge-battery =
         [1] Recharges
         *[other] recharge
     } internal batteries by { $amount } J
+entity-effect-guidebook-grant-shock-immunity =
+    { $chance ->
+        [1] Grants
+        *[other] grant
+    } shock immunity for { $time } seconds
