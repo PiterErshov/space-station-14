@@ -170,3 +170,6 @@ reagent-desc-ignisol = A volatile medicinal extract that treats frostbite by rap
 reagent-name-mine-salve = Miner's Salve
 reagent-desc-mine-salve = A powerful painkiller. Restores bruising and burns in addition to making the patient believe they are fully healed.
 mine-salve-cramps-effect = Your stomach feels empty and cramps!
+reagent-name-penthrite = Penthrite
+reagent-desc-penthrite = An expensive medicine that aids with pumping blood around the body even without a heart, and prevents the heart from slowing down.
+penthrite-heart-beating-effect = Your body is trying to give up, but your heart is still beating!

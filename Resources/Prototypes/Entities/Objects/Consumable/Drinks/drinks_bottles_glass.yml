@@ -670,6 +670,11 @@
   id: LovePotionBottle
   name: love potion bottle
   description: This food's been made... with love. Too much love is a bad thing.
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: PenthriteBottle
+  name: penthrite bottle
+  description: An expensive medicine that aids with pumping blood around the body and stabilizes critical patients.
   components:
   - type: Solution
     solution:
@@ -684,6 +689,8 @@
     sprite: Objects/Consumable/Drinks/vodkabottle.rsi
       - ReagentId: MineSalve
         Quantity: 30
+      - ReagentId: Penthrite
+        Quantity: 60
   - type: Sprite
     sprite: Objects/Consumable/Drinks/lithiumflask.rsi
   - type: Item
@@ -705,3 +712,4 @@
   - type: Item
     sprite: Objects/Consumable/Drinks/vodkabottle.rsi
   # Ported from tgstation (code/modules/reagents/chemistry/reagents/other_reagents.dm @ 6a384bfb58) - AGPL-3.0
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/cat2_medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
