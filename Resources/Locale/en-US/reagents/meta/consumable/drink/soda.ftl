@@ -66,3 +66,7 @@ reagent-desc-t-letter = You expected to find this in a soup, but this is fine to
 reagent-name-grey-bull = Grey Bull
 reagent-desc-grey-bull = Grey Bull, it gives you gloves!
 reagent-physical-desc-carbonated-oil = carbonated oil
+
+reagent-name-liquid-electricity = Liquid Electricity
+reagent-desc-liquid-electricity = The blood of Ethereals, and the stuff that keeps them going. Great for them, horrid for anyone else.
+liquid-electricity-shock-effect = You feel a jolt of electricity from inside your body!
