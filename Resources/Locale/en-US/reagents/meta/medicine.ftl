@@ -166,3 +166,7 @@ reagent-desc-heparin = Commonly used as an anticoagulant medication. Causes bloo
 
 reagent-name-ignisol = ignisol
 reagent-desc-ignisol = A volatile medicinal extract that treats frostbite by rapidly raising body temperature. Highly flammable and can cause overheating when overdosed.
+
+reagent-name-mine-salve = Miner's Salve
+reagent-desc-mine-salve = A powerful painkiller. Restores bruising and burns in addition to making the patient believe they are fully healed.
+mine-salve-cramps-effect = Your stomach feels empty and cramps!
