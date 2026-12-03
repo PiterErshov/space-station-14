@@ -468,11 +468,19 @@
   id: DrinkVoltEnergyCan
   name: 24-Volt Energy can
   description: Recharge, with 24-Volt Energy!
+
+# Ported from tgstation (drink_reagents.dm#L1343) - AGPL-3.0
+- type: entity
+  parent: DrinkCanBaseFull
+  id: DrinkTLetterCan
+  name: T can
+  description: You expected to find this in a soup, but this is fine too.
   components:
   - type: Solution
     solution:
       reagents:
       - ReagentId: VoltEnergy
+      - ReagentId: TLetter
         Quantity: 30
   - type: Sprite
     sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi

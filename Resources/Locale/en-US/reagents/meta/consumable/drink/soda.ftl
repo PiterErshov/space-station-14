@@ -59,3 +59,6 @@ reagent-name-volt-energy = 24-Volt Energy
 reagent-desc-volt-energy = An artificially coloured and flavoured electric energy drink, in lanternfruit flavour. Made for ethereals, by ethereals.
 
 
+
+reagent-name-t-letter = T
+reagent-desc-t-letter = You expected to find this in a soup, but this is fine too.
