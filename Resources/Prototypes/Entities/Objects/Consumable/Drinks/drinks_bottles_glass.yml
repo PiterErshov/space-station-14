@@ -638,3 +638,20 @@
     localizedLabel: reagent-name-sake
   - type: Sprite
     sprite: Objects/Consumable/Drinks/sakebottle.rsi
+
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: DrinkLiquidElectricityBottle
+  name: liquid electricity bottle
+  description: The blood of Ethereals, and the stuff that keeps them going. Great for them, horrid for anyone else.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: LiquidElectricity
+        Quantity: 30
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/food_reagents.dm @ 6a384bfb58) - AGPL-3.0

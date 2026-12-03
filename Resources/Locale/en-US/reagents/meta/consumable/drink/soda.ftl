@@ -55,3 +55,7 @@ reagent-desc-fourteen-loko = A highly processed liquid substance barely-passing 
 reagent-name-shamblers-juice = Shambler's Juice
 reagent-desc-shamblers-juice = ~Shake me up some of that Shambler's Juice!~
 
+
+reagent-name-liquid-electricity = Liquid Electricity
+reagent-desc-liquid-electricity = The blood of Ethereals, and the stuff that keeps them going. Great for them, horrid for anyone else.
+liquid-electricity-shock-effect = You feel a jolt of electricity from inside your body!

@@ -302,3 +302,38 @@
   physicalDesc: reagent-physical-desc-fizzy
   flavor: metallic
   color: "#66538F"
+
+- type: reagent
+  id: LiquidElectricity
+  name: reagent-name-liquid-electricity
+  parent: BaseSoda
+  desc: reagent-desc-liquid-electricity
+  physicalDesc: reagent-physical-desc-fizzy
+  flavor: metallic
+  color: "#97ee63"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Hunger
+        factor: 2.5
+      - !type:HealthChange
+        probability: 0.25
+        damage:
+          types:
+            Shock: 8
+      - !type:Jitter
+        probability: 0.25
+      - !type:PopupMessage
+        type: Local
+        visualType: MediumCaution
+        messages:
+        - liquid-electricity-shock-effect
+        probability: 0.25
+  metamorphicSprite:
+    sprite: Objects/Consumable/Drinks/space_mountain_wind_glass.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/food_reagents.dm @ 6a384bfb58) - AGPL-3.0
