@@ -500,3 +500,45 @@
         visualType: Small
         messages: [ "capsaicin-effect-light-burn" ]
         probability: 0.05
+
+- type: reagent
+  id: Love
+  name: reagent-name-love
+  group: Special
+  desc: reagent-desc-love
+  physicalDesc: reagent-physical-desc-glowing
+  flavor: sweet
+  color: "#ff7edd"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:PopupMessage
+        type: Local
+        visualType: Medium
+        messages:
+        - love-reagent-euphoria-effect
+        probability: 0.35
+      - !type:Emote
+        emote: Sigh
+        probability: 0.2
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: Love
+          min: 50
+        probability: 0.1
+        damage:
+          types:
+            Asphyxiation: 8
+            Blunt: 4
+      - !type:PopupMessage
+        conditions:
+        - !type:ReagentCondition
+          reagent: Love
+          min: 50
+        type: Local
+        visualType: LargeCaution
+        messages:
+        - love-reagent-heartattack-effect
+        probability: 0.1
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/other_reagents.dm @ 6a384bfb58) - AGPL-3.0
