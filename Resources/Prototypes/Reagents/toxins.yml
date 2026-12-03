@@ -908,3 +908,48 @@
         delay: 2.5
         walkSpeedModifier: 0.5
         sprintSpeedModifier: 0.5
+
+- type: reagent
+  id: ZombiePowder
+  name: reagent-name-zombie-powder
+  group: Toxins
+  desc: reagent-desc-zombie-powder
+  physicalDesc: reagent-physical-desc-nondescript
+  flavor: bitter
+  color: "#669900"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 4
+        type: Update
+      - !type:StaminaDamage
+        damage: 25
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectKnockdown
+        time: 3
+        delay: 4
+        type: Update
+      - !type:HealthChange
+        damage:
+          types:
+            Asphyxiation: 0.5
+    Bloodstream:
+      effects:
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 4
+        type: Update
+      - !type:StaminaDamage
+        damage: 25
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectKnockdown
+        time: 3
+        delay: 4
+        type: Update
+      - !type:HealthChange
+        damage:
+          types:
+            Asphyxiation: 0.5
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/toxin_reagents.dm @ 6a384bfb58) - AGPL-3.0
