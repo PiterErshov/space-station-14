@@ -462,3 +462,20 @@
     tags:
     - Wine
     - DrinkCan
+
+- type: entity
+  parent: DrinkCanBaseFull
+  id: DrinkVoltEnergyCan
+  name: 24-Volt Energy can
+  description: Recharge, with 24-Volt Energy!
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: VoltEnergy
+        Quantity: 30
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi
+  # Ported from tgstation ($tgSha) - AGPL-3.0

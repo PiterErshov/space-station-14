@@ -55,3 +55,7 @@ reagent-desc-fourteen-loko = A highly processed liquid substance barely-passing 
 reagent-name-shamblers-juice = Shambler's Juice
 reagent-desc-shamblers-juice = ~Shake me up some of that Shambler's Juice!~
 
+reagent-name-volt-energy = 24-Volt Energy
+reagent-desc-volt-energy = An artificially coloured and flavoured electric energy drink, in lanternfruit flavour. Made for ethereals, by ethereals.
+
+

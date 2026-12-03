@@ -302,3 +302,31 @@
   physicalDesc: reagent-physical-desc-fizzy
   flavor: metallic
   color: "#66538F"
+
+- type: reagent
+  id: VoltEnergy
+  name: reagent-name-volt-energy
+  parent: BaseSoda
+  desc: reagent-desc-volt-energy
+  physicalDesc: reagent-physical-desc-fizzy
+  flavor: sodacitrus
+  color: "#99E550"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 2
+        type: Remove
+      - !type:RechargeBattery
+        amount: 200
+  metamorphicSprite:
+    sprite: Objects/Consumable/Drinks/space_mountain_wind_glass.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+  # Ported from tgstation ($tgSha) - AGPL-3.0
