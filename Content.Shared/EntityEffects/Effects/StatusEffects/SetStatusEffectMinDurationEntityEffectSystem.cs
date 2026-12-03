@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Ported from tgstation (code/modules/reagents/chemistry/reagents/drinks/drink_reagents.dm)
+// Ported from tgstation (6a384bfb58)
 
 using Content.Shared.StatusEffectNew;
 using Content.Shared.StatusEffectNew.Components;

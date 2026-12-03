@@ -1,29 +1,5 @@
-/*Header for ported files. Fill every {placeholder}; keep the SPDX line first so the
-licence is machine-readable.
-
-C# / .cs
---------
-// SPDX-License-Identifier: AGPL-3.0-only
-// Ported from tgstation/tgstation: {upstream_path}
-// Copyright (c) /tg/station contributors (AGPL-3.0)
-// Ported by {author}, {date}. Distributed under the GNU Affero General Public License
-// v3.0; see LICENSE and NOTICE at the repository root.
-
-YAML / .yml / .json (prototypes, resources)
--------------------------------------------
-# SPDX-License-Identifier: AGPL-3.0-only
-# Ported from tgstation/tgstation: {upstream_path}
-# Copyright (c) /tg/station contributors (AGPL-3.0)
-# Distributed under the GNU Affero General Public License v3.0; see LICENSE and NOTICE.
-
-Rules
------
-- A file that merges ported and original logic is AGPL-3.0 as a whole: mark it AGPL and drop
-  the MIT header. Splitting is preferred over merging.
-- {upstream_path} is the path in tgstation at the commit the port was taken from; put that
-  commit in the port commit message.
-- Never ship a ported file without the header, even if the body is heavily rewritten.
-*/
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Ported from tgstation (6a384bfb58)
 
 using Content.IntegrationTests.Tests.Interaction;
 using Content.Shared.Eye.Blinding.Components;
