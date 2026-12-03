@@ -908,3 +908,19 @@
         delay: 2.5
         walkSpeedModifier: 0.5
         sprintSpeedModifier: 0.5
+
+# Ported from tgstation (impure_toxin_reagents.dm) - AGPL-3.0
+- type: reagent
+  id: Methanol
+  name: reagent-name-methanol
+  group: Toxins
+  desc: reagent-desc-methanol
+  physicalDesc: reagent-physical-desc-pungent
+  flavor: bitter
+  color: "#aae7e4"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:EyeDamage
+        amount: 2
+
