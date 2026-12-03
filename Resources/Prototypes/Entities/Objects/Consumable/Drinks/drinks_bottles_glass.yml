@@ -638,3 +638,20 @@
     localizedLabel: reagent-name-sake
   - type: Sprite
     sprite: Objects/Consumable/Drinks/sakebottle.rsi
+
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: LovePotionBottle
+  name: love potion bottle
+  description: This food's been made... with love. Too much love is a bad thing.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Love
+        Quantity: 60
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/other_reagents.dm @ 6a384bfb58) - AGPL-3.0

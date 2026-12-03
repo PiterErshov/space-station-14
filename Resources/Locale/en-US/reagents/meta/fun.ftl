@@ -36,3 +36,8 @@ reagent-desc-catessence = A type of carcinogenic enzyme known to break down prot
 
 reagent-name-canidessence = caninase
 reagent-desc-canidessence = A type of carcinogenic enzyme known to break down proteins found within the vocal cords of most animals. Mixing is NOT recommended.
+
+reagent-name-love = Love
+reagent-desc-love = This food's been made... with love.
+love-reagent-euphoria-effect = You feel overwhelmed with warmth and affection!
+love-reagent-heartattack-effect = Your heart races dangerously from too much love!
