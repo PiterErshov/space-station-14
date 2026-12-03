@@ -99,3 +99,5 @@ reagent-desc-hardlight-toxin = A highly advanced toxin which inundates a victim'
 
 reagent-name-methanol = methanol
 reagent-desc-methanol = A light, colourless liquid with a distinct smell. Ingestion can lead to blindness.
+reagent-name-zombie-powder = Zombie Powder
+reagent-desc-zombie-powder = A strong neurotoxin that puts the patient into a death-like state.

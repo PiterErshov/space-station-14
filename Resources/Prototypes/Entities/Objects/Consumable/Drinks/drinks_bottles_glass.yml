@@ -655,12 +655,18 @@
   id: DrinkLiquidElectricityBottle
   name: liquid electricity bottle
   description: The blood of Ethereals, and the stuff that keeps them going. Great for them, horrid for anyone else.
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: ZombiePowderBottle
+  name: zombie powder bottle
+  description: A strong neurotoxin that puts the patient into a death-like state.
   components:
   - type: Solution
     solution:
       reagents:
       - ReagentId: Methanol
       - ReagentId: LiquidElectricity
+      - ReagentId: ZombiePowder
         Quantity: 30
   - type: Sprite
     sprite: Objects/Consumable/Drinks/vodkabottle.rsi
@@ -674,3 +680,4 @@
     sprite: Objects/Consumable/Drinks/lithiumflask.rsi
   # Ported from tgstation (code/modules/reagents/chemistry/reagents/medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
   # Ported from tgstation (code/modules/reagents/chemistry/reagents/food_reagents.dm @ 6a384bfb58) - AGPL-3.0
+  # Ported from tgstation (code/modules/reagents/chemistry/reagents/toxin_reagents.dm @ 6a384bfb58) - AGPL-3.0
