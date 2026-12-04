@@ -915,7 +915,7 @@
   name: reagent-name-methanol
   group: Toxins
   desc: reagent-desc-methanol
-  physicalDesc: reagent-physical-desc-clear
+  physicalDesc: reagent-physical-desc-translucent
   flavor: alcohol
   color: "#FFFFFF"
   metabolisms:
