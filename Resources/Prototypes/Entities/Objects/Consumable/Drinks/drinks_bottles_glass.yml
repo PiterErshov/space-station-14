@@ -1,4 +1,4 @@
-# When adding new drinks also add to random spawner located in Resources\Prototypes\Entities\Markers\Spawners\Random\Food_Drinks\drinks_bottles.yml
+﻿# When adding new drinks also add to random spawner located in Resources\Prototypes\Entities\Markers\Spawners\Random\Food_Drinks\drinks_bottles.yml
 
 - type: entity
   abstract: true
@@ -102,7 +102,7 @@
 - type: entity
   parent: [DrinkVisualsAllFilled, DrinkBottleGlassBase]
   id: DrinkBottleAlcoClear
-  name: Miss Blue Curaçao
+  name: Miss Blue Cura├зao
   description: A fruity, exceptionally azure drink. Does not allow the imbiber to use the fifth magic.
   components:
   - type: Label
@@ -301,7 +301,7 @@
 - type: entity
   parent: [DrinkVisualsAllFilled, DrinkBottleGlassBase]
   id: DrinkBottlePatron
-  name: Wrapp Artiste Patrón bottle
+  name: Wrapp Artiste Patr├│n bottle
   description: Silver laced tequila, served in space night clubs across the galaxy.
   components:
   - type: Label
@@ -639,37 +639,109 @@
   - type: Sprite
     sprite: Objects/Consumable/Drinks/sakebottle.rsi
 
-# Ported from tgstation (impure_toxin_reagents.dm) - AGPL-3.0
+# Ported from tgstation (6a384bfb58) - AGPL-3.0
 - type: entity
   parent: DrinkBottleGlassBaseFull
   id: DrinkMethanolBottle
   name: methanol bottle
   description: A light, colourless liquid with a distinct smell. Ingestion can lead to blindness.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Methanol
+        Quantity: 30
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
 - type: entity
   parent: DrinkBottleGlassBaseFull
   id: MineSalveBottle
   name: miner's salve bottle
   description: A small bottle of thick miner's salve for treating bruises and burns.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: MineSalve
+        Quantity: 30
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/lithiumflask.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/lithiumflask.rsi
+
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/food_reagents.dm @ 6a384bfb58) - AGPL-3.0
 - type: entity
   parent: DrinkBottleGlassBaseFull
   id: DrinkLiquidElectricityBottle
   name: liquid electricity bottle
   description: The blood of Ethereals, and the stuff that keeps them going. Great for them, horrid for anyone else.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: LiquidElectricity
+        Quantity: 30
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/toxin_reagents.dm @ 6a384bfb58) - AGPL-3.0
 - type: entity
   parent: DrinkBottleGlassBaseFull
   id: ZombiePowderBottle
   name: zombie powder bottle
   description: A strong neurotoxin that puts the patient into a death-like state.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: ZombiePowder
+        Quantity: 30
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/drinks/alcohol_reagents.dm @ 6a384bfb58) - AGPL-3.0
 - type: entity
   parent: DrinkBottleGlassBaseFull
   id: DrinkEntropicBrewBottle
   name: entropic brew bottle
   description: Beyond foul. This fluid is an affront to the very concept of ordered beauty.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: EntropicBrew
+        Quantity: 60
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/absinthebottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/absinthebottle.rsi
+
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/other_reagents.dm @ 6a384bfb58) - AGPL-3.0
 - type: entity
   parent: DrinkBottleGlassBaseFull
   id: LovePotionBottle
   name: love potion bottle
   description: This food's been made... with love. Too much love is a bad thing.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Love
+        Quantity: 60
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/cat2_medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
 - type: entity
   parent: DrinkBottleGlassBaseFull
   id: PenthriteBottle
@@ -679,37 +751,9 @@
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Methanol
-      - ReagentId: LiquidElectricity
-      - ReagentId: ZombiePowder
-        Quantity: 30
-  - type: Sprite
-    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
-  - type: Item
-    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
-      - ReagentId: MineSalve
-        Quantity: 30
       - ReagentId: Penthrite
         Quantity: 60
   - type: Sprite
     sprite: Objects/Consumable/Drinks/lithiumflask.rsi
   - type: Item
     sprite: Objects/Consumable/Drinks/lithiumflask.rsi
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/food_reagents.dm @ 6a384bfb58) - AGPL-3.0
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/toxin_reagents.dm @ 6a384bfb58) - AGPL-3.0
-      - ReagentId: EntropicBrew
-        Quantity: 60
-  - type: Sprite
-    sprite: Objects/Consumable/Drinks/absinthebottle.rsi
-  - type: Item
-    sprite: Objects/Consumable/Drinks/absinthebottle.rsi
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/drinks/alcohol_reagents.dm @ 6a384bfb58) - AGPL-3.0
-      - ReagentId: Love
-        Quantity: 60
-  - type: Sprite
-    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
-  - type: Item
-    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/other_reagents.dm @ 6a384bfb58) - AGPL-3.0
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/cat2_medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
