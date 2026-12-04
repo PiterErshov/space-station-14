@@ -1,4 +1,4 @@
-# When adding new drinks also add to random spawner located in Resources\Prototypes\Entities\Markers\Spawners\Random\Food_Drinks\drinks_soda.yml
+﻿# When adding new drinks also add to random spawner located in Resources\Prototypes\Entities\Markers\Spawners\Random\Food_Drinks\drinks_soda.yml
 - type: entity
   abstract: true
   parent: [ DrinkBaseMaterialMetal, SolutionSmall, DrinkBase, DrinkBaseOpenable, DrinkVisualsOpenable ]
@@ -463,18 +463,41 @@
     - Wine
     - DrinkCan
 
+# Ported from tgstation (6a384bfb58) - AGPL-3.0
 - type: entity
   parent: DrinkCanBaseFull
   id: DrinkVoltEnergyCan
   name: 24-Volt Energy can
   description: Recharge, with 24-Volt Energy!
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: VoltEnergy
+        Quantity: 30
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi
 
-# Ported from tgstation (drink_reagents.dm#L1343) - AGPL-3.0
 - type: entity
   parent: DrinkCanBaseFull
   id: DrinkTLetterCan
-  name: T can
-  description: You expected to find this in a soup, but this is fine too.
+  name: T-Letter can
+  description: A can of T-Letter, an energy drink that keeps you quiet.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: TLetter
+        Quantity: 30
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/energy_drink.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/energy_drink.rsi
+
+- type: entity
+  parent: DrinkCanBaseFull
   id: DrinkGreyBullCan
   name: Grey Bull can
   description: Grey Bull, it gives you gloves!
@@ -482,18 +505,9 @@
   - type: Solution
     solution:
       reagents:
-      - ReagentId: VoltEnergy
-      - ReagentId: TLetter
-        Quantity: 30
-  - type: Sprite
-    sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi
-  - type: Item
-    sprite: Objects/Consumable/Drinks/space_mountain_wind.rsi
-  # Ported from tgstation ($tgSha) - AGPL-3.0
       - ReagentId: GreyBull
         Quantity: 20
   - type: Sprite
     sprite: Objects/Consumable/Drinks/energy_drink.rsi
   - type: Item
     sprite: Objects/Consumable/Drinks/energy_drink.rsi
-  # Ported from tgstation (code/modules/reagents/reagent_containers/cups/soda.dm @ 6a384bfb58) - AGPL-3.0

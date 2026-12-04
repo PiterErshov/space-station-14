@@ -1,4 +1,4 @@
-- type: reagent
+﻿- type: reagent
   id: Cola
   name: reagent-name-cola
   parent: BaseSoda
@@ -303,6 +303,7 @@
   flavor: metallic
   color: "#66538F"
 
+# Ported from tgstation (6a384bfb58) - AGPL-3.0
 - type: reagent
   id: VoltEnergy
   name: reagent-name-volt-energy
@@ -311,8 +312,25 @@
   physicalDesc: reagent-physical-desc-fizzy
   flavor: sodacitrus
   color: "#99E550"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 2
+        type: Remove
+      - !type:RechargeBattery
+        amount: 200
+  metamorphicSprite:
+    sprite: Objects/Consumable/Drinks/space_mountain_wind_glass.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
 
-# Ported from tgstation (drink_reagents.dm#L1343) - AGPL-3.0
 - type: reagent
   id: TLetter
   name: reagent-name-t-letter
@@ -320,7 +338,33 @@
   desc: reagent-desc-t-letter
   physicalDesc: reagent-physical-desc-fizzy
   flavor: sodacitrus
-  color: "#583d09"
+  color: "#4B3B47"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+      - !type:SetStatusEffectMinDuration
+        effectProto: StatusEffectMuted
+        minDuration: 60
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 2
+        type: Remove
+      - !type:HealthChange
+        probability: 0.25
+        damage:
+          types:
+            Poison: -5
+  metamorphicSprite:
+    sprite: Objects/Consumable/Drinks/space_mountain_wind_glass.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+
+- type: reagent
   id: GreyBull
   name: reagent-name-grey-bull
   parent: BaseSoda
@@ -328,13 +372,6 @@
   physicalDesc: reagent-physical-desc-carbonated-oil
   flavor: sodacitrus
   color: "#EEFF00"
-  id: LiquidElectricity
-  name: reagent-name-liquid-electricity
-  parent: BaseSoda
-  desc: reagent-desc-liquid-electricity
-  physicalDesc: reagent-physical-desc-fizzy
-  flavor: metallic
-  color: "#97ee63"
   metabolisms:
     Digestion:
       effects:
@@ -348,8 +385,6 @@
         effectProto: StatusEffectDrowsiness
         time: 2
         type: Remove
-      - !type:RechargeBattery
-        amount: 200
       - !type:Drunk
         boozePower: 5
       - !type:AdjustTemperature
@@ -357,6 +392,25 @@
         - !type:TemperatureCondition
           min: 310.15
         amount: -15000
+  metamorphicSprite:
+    sprite: Objects/Consumable/Drinks/space_mountain_wind_glass.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+
+- type: reagent
+  id: LiquidElectricity
+  name: reagent-name-liquid-electricity
+  parent: BaseSoda
+  desc: reagent-desc-liquid-electricity
+  physicalDesc: reagent-physical-desc-fizzy
+  flavor: metallic
+  color: "#97ee63"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
         satiationType: Hunger
         factor: 2.5
       - !type:HealthChange
@@ -378,18 +432,3 @@
   metamorphicMaxFillLevels: 5
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
-  # Ported from tgstation ($tgSha) - AGPL-3.0
-      - !type:SetStatusEffectMinDuration
-        effectProto: StatusEffectMuted
-        minDuration: 60
-      - !type:ModifyStatusEffect
-        effectProto: StatusEffectDrowsiness
-        time: 15
-        type: Remove
-      - !type:HealthChange
-        probability: 0.25
-        damage:
-          types:
-            Poison: -5
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/drinks/drink_reagents.dm @ 6a384bfb58) - AGPL-3.0
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/food_reagents.dm @ 6a384bfb58) - AGPL-3.0

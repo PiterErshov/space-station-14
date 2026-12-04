@@ -1,4 +1,4 @@
-reagent-name-cola = Space Cola
+﻿reagent-name-cola = Space Cola
 reagent-desc-cola = A sweet, carbonated soft drink.
 
 reagent-name-shirley-temple = Shirley Temple
@@ -55,18 +55,14 @@ reagent-desc-fourteen-loko = A highly processed liquid substance barely-passing 
 reagent-name-shamblers-juice = Shambler's Juice
 reagent-desc-shamblers-juice = ~Shake me up some of that Shambler's Juice!~
 
+
 reagent-name-volt-energy = 24-Volt Energy
 reagent-desc-volt-energy = An artificially coloured and flavoured electric energy drink, in lanternfruit flavour. Made for ethereals, by ethereals.
-
-
-
-reagent-name-t-letter = T
-reagent-desc-t-letter = You expected to find this in a soup, but this is fine too.
-
+reagent-name-t-letter = T-Letter
+reagent-desc-t-letter = A mysterious drink that makes you unusually quiet.
 reagent-name-grey-bull = Grey Bull
 reagent-desc-grey-bull = Grey Bull, it gives you gloves!
 reagent-physical-desc-carbonated-oil = carbonated oil
-
 reagent-name-liquid-electricity = Liquid Electricity
 reagent-desc-liquid-electricity = The blood of Ethereals, and the stuff that keeps them going. Great for them, horrid for anyone else.
 liquid-electricity-shock-effect = You feel a jolt of electricity from inside your body!

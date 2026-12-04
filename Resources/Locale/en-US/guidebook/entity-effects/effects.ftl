@@ -1,4 +1,4 @@
--create-3rd-person =
+﻿-create-3rd-person =
     { $chance ->
         [1] Creates
         *[other] create
@@ -562,12 +562,18 @@ entity-effect-guidebook-make-trap-in-container =
         *[other] traps
     } the metabolizer inside a { $entityname }
 
-
 entity-effect-guidebook-recharge-battery =
     { $chance ->
         [1] Recharges
         *[other] recharge
     } internal batteries by { $amount } J
+
+entity-effect-guidebook-set-status-effect-min-duration =
+    { $chance ->
+        [1] Sets
+        *[other] set
+    } minimum duration of { $effect } to { $time } seconds
+
 entity-effect-guidebook-grant-shock-immunity =
     { $chance ->
         [1] Grants

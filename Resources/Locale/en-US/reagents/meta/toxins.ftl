@@ -1,4 +1,4 @@
-reagent-name-toxin = toxin
+﻿reagent-name-toxin = toxin
 reagent-desc-toxin = An unsurprisingly toxic chemical.
 
 reagent-name-carpotoxin = carpotoxin
@@ -97,7 +97,7 @@ reagent-desc-phosphoric-acid = An acidic chemical often used in agriculture. Kee
 reagent-name-hardlight-toxin = hardlight toxin
 reagent-desc-hardlight-toxin = A highly advanced toxin which inundates a victim's nervous system with ionizing radiation when metabolized.
 
-reagent-name-methanol = methanol
+reagent-name-methanol = Methanol
 reagent-desc-methanol = A light, colourless liquid with a distinct smell. Ingestion can lead to blindness.
 reagent-name-zombie-powder = Zombie Powder
 reagent-desc-zombie-powder = A strong neurotoxin that puts the patient into a death-like state.

@@ -1,4 +1,4 @@
-- type: reagent
+﻿- type: reagent
   id: Toxin
   name: reagent-name-toxin
   group: Toxins
@@ -909,15 +909,15 @@
         walkSpeedModifier: 0.5
         sprintSpeedModifier: 0.5
 
-# Ported from tgstation (impure_toxin_reagents.dm) - AGPL-3.0
+# Ported from tgstation (6a384bfb58) - AGPL-3.0
 - type: reagent
   id: Methanol
   name: reagent-name-methanol
   group: Toxins
   desc: reagent-desc-methanol
-  physicalDesc: reagent-physical-desc-pungent
-  flavor: bitter
-  color: "#aae7e4"
+  physicalDesc: reagent-physical-desc-clear
+  flavor: alcohol
+  color: "#FFFFFF"
   metabolisms:
     Digestion:
       effects:
@@ -967,4 +967,3 @@
         damage:
           types:
             Asphyxiation: 0.5
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/toxin_reagents.dm @ 6a384bfb58) - AGPL-3.0
