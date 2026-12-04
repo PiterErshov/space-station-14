@@ -1,4 +1,4 @@
-reagent-name-absinthe = absinthe
+﻿reagent-name-absinthe = absinthe
 reagent-desc-absinthe = A anise-flavoured spirit derived from botanicals.
 
 reagent-name-ale = ale
@@ -7,7 +7,7 @@ reagent-desc-ale = A dark alchoholic beverage made by malted barley and yeast.
 reagent-name-beer = beer
 reagent-desc-beer = An alcoholic beverage made from malted grains, hops, yeast, and water.
 
-reagent-name-blue-curacao = blue Curaçao
+reagent-name-blue-curacao = blue Cura├зao
 reagent-desc-blue-curacao = Exotically blue, fruity drink, distilled from oranges.
 
 reagent-name-cognac = cognac
@@ -146,7 +146,7 @@ reagent-name-eggnog = eggnog
 reagent-desc-eggnog = Not enough egg.
 
 reagent-name-electric-shark = electric shark
-reagent-desc-electric-shark = Fun Shark fact: Selachians make up 20% of Space Station 16’s Engineering staff!
+reagent-desc-electric-shark = Fun Shark fact: Selachians make up 20% of Space Station 16тАЩs Engineering staff!
 
 reagent-name-erika-surprise = Erika surprise
 reagent-desc-erika-surprise = The surprise is, it's green!
@@ -188,13 +188,13 @@ reagent-name-jack-rose = Jack rose
 reagent-desc-jack-rose = Excessively Red.
 
 reagent-name-jungle-bird = jungle bird
-reagent-desc-jungle-bird = Despite the name, it’s not exceptionally popular among Voxes.
+reagent-desc-jungle-bird = Despite the name, itтАЩs not exceptionally popular among Voxes.
 
 reagent-name-kalimotxo = kalimotxo
 reagent-desc-kalimotxo = A high-class Cuba Libre, for the discerning alcoholic.
 
 reagent-name-tortuga = Tortuga
-reagent-desc-tortuga = Perfect for pirates who’ve been selected as the designated driver. Yarr!
+reagent-desc-tortuga = Perfect for pirates whoтАЩve been selected as the designated driver. Yarr!
 
 reagent-name-long-island-iced-tea = Long Island iced tea
 reagent-desc-long-island-iced-tea = The liquor cabinet, brought together in a delicious mix. Intended for middle-aged alcoholic women only.
@@ -224,7 +224,7 @@ reagent-name-mojito = Mojito
 reagent-desc-mojito = If it's good enough for Spesscuba, it's good enough for you.
 
 reagent-name-monkey-business = monkey business
-reagent-desc-monkey-business = You’ve got to wonder how the monkeys feel about this drink.
+reagent-desc-monkey-business = YouтАЩve got to wonder how the monkeys feel about this drink.
 
 reagent-name-moonshine = moonshine
 reagent-desc-moonshine = Artisanal homemade liquor. What could go wrong?
@@ -232,10 +232,10 @@ reagent-desc-moonshine = Artisanal homemade liquor. What could go wrong?
 reagent-name-painkiller = painkiller
 reagent-desc-painkiller = A cure for what ails you.
 
-reagent-name-patron = Patrón
+reagent-name-patron = Patr├│n
 reagent-desc-patron = Tequila with silver in it, a favorite of alcoholic women in the club scene.
 
-reagent-name-pina-colada = Piña Colada
+reagent-name-pina-colada = Pi├▒a Colada
 reagent-desc-pina-colada = For getting lost in the rain.
 
 reagent-name-radler = radler
@@ -266,7 +266,7 @@ reagent-name-snow-white = Snow White
 reagent-desc-snow-white = A cold refreshment.
 
 reagent-name-sui-dream = sui dream
-reagent-desc-sui-dream = 'Comprised of: White soda, blue Curaçao, melon liquor.'
+reagent-desc-sui-dream = 'Comprised of: White soda, blue Cura├зao, melon liquor.'
 
 reagent-name-syndicate-bomb = syndicate bomb
 reagent-desc-syndicate-bomb = Somebody set us up the bomb!
@@ -320,7 +320,7 @@ reagent-name-rubberneck = rubberneck
 reagent-desc-rubberneck = A popular drink amongst those adhering to an all synthetic diet.
 
 reagent-name-caipirinha = caipirinha
-reagent-desc-caipirinha = The São Paulo special, straight from old Brazil.
+reagent-desc-caipirinha = The S├гo Paulo special, straight from old Brazil.
 
 reagent-name-daiquiri = daiquiri
 reagent-desc-daiquiri = A classic rum cocktail which remains popular even in the cold reaches of space.

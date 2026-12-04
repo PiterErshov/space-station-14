@@ -1,4 +1,4 @@
-- type: reagent
+﻿- type: reagent
   id: Cryptobiolin
   name: reagent-name-cryptobiolin
   group: Medicine
@@ -1653,6 +1653,7 @@
         multiplier: 0.1
       - !type:Ignite
 
+# Ported from tgstation (6a384bfb58) - AGPL-3.0
 - type: reagent
   id: MineSalve
   name: reagent-name-mine-salve
@@ -1661,13 +1662,6 @@
   physicalDesc: reagent-physical-desc-sticky
   flavor: medicine
   color: "#6D6374"
-  id: Penthrite
-  name: reagent-name-penthrite
-  group: Medicine
-  desc: reagent-desc-penthrite
-  physicalDesc: reagent-physical-desc-translucent
-  flavor: medicine
-  color: "#F5F5F5"
   metabolisms:
     Bloodstream:
       effects:
@@ -1686,7 +1680,19 @@
         messages:
         - mine-salve-cramps-effect
         probability: 0.5
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
+
+- type: reagent
+  id: Penthrite
+  name: reagent-name-penthrite
+  group: Medicine
+  desc: reagent-desc-penthrite
+  physicalDesc: reagent-physical-desc-translucent
+  flavor: medicine
+  color: "#F5F5F5"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:EvenHealthChange
         conditions:
         - !type:MobStateCondition
           mobstate: Critical
@@ -1734,4 +1740,3 @@
           Burn: -2
           Toxin: -2
           Airloss: -6
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/cat2_medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0

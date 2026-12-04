@@ -1,4 +1,4 @@
-- type: reagent
+﻿- type: reagent
   id: Carpetium
   name: reagent-name-carpetium
   group: Special
@@ -501,6 +501,7 @@
         messages: [ "capsaicin-effect-light-burn" ]
         probability: 0.05
 
+# Ported from tgstation (6a384bfb58) - AGPL-3.0
 - type: reagent
   id: Love
   name: reagent-name-love
@@ -541,4 +542,3 @@
         messages:
         - love-reagent-heartattack-effect
         probability: 0.1
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/other_reagents.dm @ 6a384bfb58) - AGPL-3.0

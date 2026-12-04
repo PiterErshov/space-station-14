@@ -1,4 +1,4 @@
-
+﻿
 # Base Alcohol
 
 - type: reagent
@@ -2282,6 +2282,7 @@
           type: [Dwarf]
           inverted: true
 
+# Ported from tgstation (6a384bfb58) - AGPL-3.0
 - type: reagent
   id: EntropicBrew
   name: reagent-name-entropic-brew
@@ -2319,4 +2320,3 @@
         messages:
         - entropic-brew-apathy-effect
         probability: 0.25
-  # Ported from tgstation (code/modules/reagents/chemistry/reagents/drinks/alcohol_reagents.dm @ 6a384bfb58) - AGPL-3.0
