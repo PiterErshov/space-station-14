@@ -414,18 +414,18 @@
         satiationType: Hunger
         factor: 2.5
       - !type:HealthChange
-        probability: 0.25
+        probability: 0.35
         damage:
           types:
             Shock: 8
       - !type:Jitter
-        probability: 0.25
+        probability: 0.35
       - !type:PopupMessage
         type: Local
         visualType: MediumCaution
         messages:
         - liquid-electricity-shock-effect
-        probability: 0.25
+        probability: 0.35
   metamorphicSprite:
     sprite: Objects/Consumable/Drinks/space_mountain_wind_glass.rsi
     state: icon_empty

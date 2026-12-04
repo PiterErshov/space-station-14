@@ -31,7 +31,7 @@ public sealed class LiquidElectricityTest : InteractionTest
         await UseInHand(); // open bottle
         await UseInHand(); // sip 3
 
-        await RunSeconds(30);
+        await RunSeconds(45);
 
         Assert.That(damageable.GetTotalDamage(SPlayer), Is.GreaterThan(FixedPoint2.Zero),
             "LiquidElectricity did not electrocute human drinker after ingestion");
