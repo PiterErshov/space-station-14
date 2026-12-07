@@ -561,3 +561,9 @@ entity-effect-guidebook-make-trap-in-container =
         [1] Traps
         *[other] traps
     } the metabolizer inside a { $entityname }
+
+entity-effect-guidebook-grant-point-light =
+    { $chance ->
+        [1] Causes
+        *[other] cause
+    } the body to emit light for { $time } seconds

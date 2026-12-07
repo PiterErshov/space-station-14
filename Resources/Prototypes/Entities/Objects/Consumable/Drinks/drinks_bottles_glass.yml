@@ -638,3 +638,20 @@
     localizedLabel: reagent-name-sake
   - type: Sprite
     sprite: Objects/Consumable/Drinks/sakebottle.rsi
+
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/other_reagents.dm @ 6a384bfb58) - AGPL-3.0
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: LuminescentFluidBottle
+  name: green luminescent fluid bottle
+  description: A colored fluid that produces light as a result of a chemical reaction with oxygen.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: LuminescentFluid
+        Quantity: 60
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
