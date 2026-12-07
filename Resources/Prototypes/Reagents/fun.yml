@@ -1,4 +1,4 @@
-- type: reagent
+﻿- type: reagent
   id: Carpetium
   name: reagent-name-carpetium
   group: Special
@@ -500,3 +500,75 @@
         visualType: Small
         messages: [ "capsaicin-effect-light-burn" ]
         probability: 0.05
+
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/impure_reagents/impure_medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
+- type: reagent
+  id: Newtonium
+  name: reagent-name-newtonium
+  group: Special
+  desc: reagent-desc-newtonium
+  physicalDesc: reagent-physical-desc-dense
+  flavor: metallic
+  color: "#4b0082"
+  metabolisms:
+    Digestion:
+      metabolizationRate: 0.5
+      effects:
+      - !type:ForceGravity
+        duration: 5
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: Newtonium
+          min: 10
+        damage:
+          types:
+            Blunt: 1.5
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: Newtonium
+          min: 30
+        damage:
+          types:
+            Blunt: 4
+            Slash: 4
+      - !type:ModifyStatusEffect
+        conditions:
+        - !type:ReagentCondition
+          reagent: Newtonium
+          min: 30
+        effectProto: StatusEffectKnockdown
+        time: 3
+        type: Add
+    Bloodstream:
+      metabolizationRate: 0.5
+      effects:
+      - !type:ForceGravity
+        duration: 5
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: Newtonium
+          min: 10
+        damage:
+          types:
+            Blunt: 1.5
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: Newtonium
+          min: 30
+        damage:
+          types:
+            Blunt: 4
+            Slash: 4
+      - !type:ModifyStatusEffect
+        conditions:
+        - !type:ReagentCondition
+          reagent: Newtonium
+          min: 30
+        effectProto: StatusEffectKnockdown
+        time: 3
+        type: Add
+

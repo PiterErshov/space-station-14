@@ -561,3 +561,9 @@ entity-effect-guidebook-make-trap-in-container =
         [1] Traps
         *[other] traps
     } the metabolizer inside a { $entityname }
+
+entity-effect-guidebook-force-gravity =
+    { $chance ->
+        [1] Subjects
+        *[other] subject
+    } the metabolizer to artificial gravity for { $time } seconds
