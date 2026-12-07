@@ -36,3 +36,7 @@ reagent-desc-catessence = A type of carcinogenic enzyme known to break down prot
 
 reagent-name-canidessence = caninase
 reagent-desc-canidessence = A type of carcinogenic enzyme known to break down proteins found within the vocal cords of most animals. Mixing is NOT recommended.
+
+reagent-name-cryogelidia = Cryogelidia
+reagent-desc-cryogelidia = Freezes the live or dead patient in a cryostasis ice block. Won't work if you drink it.
+reagent-physical-desc-crystalline = crystalline

@@ -561,3 +561,9 @@ entity-effect-guidebook-make-trap-in-container =
         [1] Traps
         *[other] traps
     } the metabolizer inside a { $entityname }
+
+entity-effect-guidebook-cryo-stasis =
+    { $chance ->
+        [1] Encases
+        *[other] encase
+    } the metabolizer in cryostasis for { $time } seconds
