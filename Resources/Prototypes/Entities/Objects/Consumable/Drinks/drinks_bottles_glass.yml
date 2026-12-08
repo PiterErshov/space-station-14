@@ -653,6 +653,12 @@
   id: NewtoniumBottle
   name: newtonium bottle
   description: Experimental reagent that induces heavy gravokinetic effects on users.
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/impure_reagents.dm @ 6a384bfb58) - AGPL-3.0
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: CryogelidiaBottle
+  name: cryogelidia bottle
+  description: Freezes the live or dead patient in a cryostasis ice block. Won't work if you drink it.
   components:
   - type: Solution
     solution:
@@ -751,6 +757,7 @@
       - ReagentId: Love
       - ReagentId: LuminescentFluid
       - ReagentId: Newtonium
+      - ReagentId: Cryogelidia
         Quantity: 60
   - type: Sprite
     sprite: Objects/Consumable/Drinks/vodkabottle.rsi

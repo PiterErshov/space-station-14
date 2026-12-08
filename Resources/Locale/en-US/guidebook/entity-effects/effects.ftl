@@ -589,3 +589,8 @@ entity-effect-guidebook-force-gravity =
         [1] Subjects
         *[other] subject
     } the metabolizer to artificial gravity for { $time } seconds
+entity-effect-guidebook-cryo-stasis =
+    { $chance ->
+        [1] Encases
+        *[other] encase
+    } the metabolizer in cryostasis for { $time } seconds

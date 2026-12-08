@@ -653,3 +653,26 @@
         time: 3
         type: Add
 
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/impure_reagents.dm @ 6a384bfb58) - AGPL-3.0
+- type: reagent
+  id: Cryogelidia
+  name: reagent-name-cryogelidia
+  group: Special
+  desc: reagent-desc-cryogelidia
+  physicalDesc: reagent-physical-desc-crystalline
+  flavor: cold
+  color: "#03dbfc"
+  metabolisms:
+    Digestion:
+      metabolizationRate: 0.5
+      effects: []
+    Bloodstream:
+      metabolizationRate: 0.5
+      effects:
+      - !type:CryoStasis
+        duration: 5
+      - !type:AdjustTemperature
+        conditions:
+        - !type:TemperatureCondition
+          min: 173.15
+        amount: -15000

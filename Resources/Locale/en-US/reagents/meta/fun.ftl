@@ -46,3 +46,6 @@ reagent-desc-luminescent-fluid = A colored fluid that produces light as a result
 reagent-name-newtonium = Newtonium
 reagent-desc-newtonium = Experimental reagent that induces heavy gravokinetic effects on users.
 reagent-physical-desc-dense = dense
+reagent-name-cryogelidia = Cryogelidia
+reagent-desc-cryogelidia = Freezes the live or dead patient in a cryostasis ice block. Won't work if you drink it.
+reagent-physical-desc-crystalline = crystalline
