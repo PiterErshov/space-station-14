@@ -103,7 +103,6 @@
   parent: [DrinkVisualsAllFilled, DrinkBottleGlassBase]
   id: DrinkBottleAlcoClear
   name: Miss Blue Cura├зao
-  name: Miss Blue CuraГ§ao
   description: A fruity, exceptionally azure drink. Does not allow the imbiber to use the fifth magic.
   components:
   - type: Label
@@ -303,7 +302,6 @@
   parent: [DrinkVisualsAllFilled, DrinkBottleGlassBase]
   id: DrinkBottlePatron
   name: Wrapp Artiste Patr├│n bottle
-  name: Wrapp Artiste PatrГіn bottle
   description: Silver laced tequila, served in space night clubs across the galaxy.
   components:
   - type: Label
@@ -647,18 +645,6 @@
   id: DrinkMethanolBottle
   name: methanol bottle
   description: A light, colourless liquid with a distinct smell. Ingestion can lead to blindness.
-# Ported from tgstation (code/modules/reagents/chemistry/reagents/impure_reagents/impure_medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
-- type: entity
-  parent: DrinkBottleGlassBaseFull
-  id: NewtoniumBottle
-  name: newtonium bottle
-  description: Experimental reagent that induces heavy gravokinetic effects on users.
-# Ported from tgstation (code/modules/reagents/chemistry/reagents/impure_reagents.dm @ 6a384bfb58) - AGPL-3.0
-- type: entity
-  parent: DrinkBottleGlassBaseFull
-  id: CryogelidiaBottle
-  name: cryogelidia bottle
-  description: Freezes the live or dead patient in a cryostasis ice block. Won't work if you drink it.
   components:
   - type: Solution
     solution:
@@ -744,20 +730,11 @@
   id: LovePotionBottle
   name: love potion bottle
   description: This food's been made... with love. Too much love is a bad thing.
-# Ported from tgstation (code/modules/reagents/chemistry/reagents/other_reagents.dm @ 6a384bfb58) - AGPL-3.0
-- type: entity
-  parent: DrinkBottleGlassBaseFull
-  id: LuminescentFluidBottle
-  name: green luminescent fluid bottle
-  description: A colored fluid that produces light as a result of a chemical reaction with oxygen.
   components:
   - type: Solution
     solution:
       reagents:
       - ReagentId: Love
-      - ReagentId: LuminescentFluid
-      - ReagentId: Newtonium
-      - ReagentId: Cryogelidia
         Quantity: 60
   - type: Sprite
     sprite: Objects/Consumable/Drinks/vodkabottle.rsi
@@ -781,3 +758,53 @@
   - type: Item
     sprite: Objects/Consumable/Drinks/lithiumflask.rsi
 
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/other_reagents.dm @ 6a384bfb58) - AGPL-3.0
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: LuminescentFluidBottle
+  name: green luminescent fluid bottle
+  description: A colored fluid that produces light as a result of a chemical reaction with oxygen.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: LuminescentFluid
+        Quantity: 60
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/impure_reagents/impure_medicine_reagents.dm @ 6a384bfb58) - AGPL-3.0
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: NewtoniumBottle
+  name: newtonium bottle
+  description: Experimental reagent that induces heavy gravokinetic effects on users.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Newtonium
+        Quantity: 60
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/impure_reagents.dm @ 6a384bfb58) - AGPL-3.0
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: CryogelidiaBottle
+  name: cryogelidia bottle
+  description: Freezes the live or dead patient in a cryostasis ice block. Won't work if you drink it.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Cryogelidia
+        Quantity: 60
+  - type: Sprite
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
+  - type: Item
+    sprite: Objects/Consumable/Drinks/vodkabottle.rsi
