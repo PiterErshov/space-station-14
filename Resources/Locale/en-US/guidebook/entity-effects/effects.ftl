@@ -579,3 +579,8 @@ entity-effect-guidebook-grant-shock-immunity =
         [1] Grants
         *[other] grant
     } shock immunity for { $time } seconds
+entity-effect-guidebook-grant-point-light =
+    { $chance ->
+        [1] Causes
+        *[other] cause
+    } the body to emit light for { $time } seconds

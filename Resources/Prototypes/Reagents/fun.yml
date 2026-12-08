@@ -542,3 +542,43 @@
         messages:
         - love-reagent-heartattack-effect
         probability: 0.1
+# Ported from tgstation (code/modules/reagents/chemistry/reagents/other_reagents.dm @ 6a384bfb58) - AGPL-3.0
+- type: reagent
+  id: LuminescentFluid
+  name: reagent-name-luminescent-fluid
+  group: Special
+  desc: reagent-desc-luminescent-fluid
+  physicalDesc: reagent-physical-desc-glowing
+  flavor: bitter
+  color: "#00FF00"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:GrantPointLight
+        conditions:
+        - !type:ReagentCondition
+          reagent: LuminescentFluid
+          min: 20
+        color: "#00FF00"
+        radius: 3.5
+        duration: 5
+      - !type:HealthChange
+        probability: 0.08
+        damage:
+          types:
+            Poison: 1.5
+    Bloodstream:
+      effects:
+      - !type:GrantPointLight
+        conditions:
+        - !type:ReagentCondition
+          reagent: LuminescentFluid
+          min: 20
+        color: "#00FF00"
+        radius: 3.5
+        duration: 5
+      - !type:HealthChange
+        probability: 0.08
+        damage:
+          types:
+            Poison: 1.5
