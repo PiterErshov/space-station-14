@@ -43,3 +43,6 @@ love-reagent-euphoria-effect = You feel overwhelmed with warmth and affection!
 love-reagent-heartattack-effect = Your heart races dangerously from too much love!
 reagent-name-luminescent-fluid = Green Luminescent Fluid
 reagent-desc-luminescent-fluid = A colored fluid that produces light as a result of a chemical reaction with oxygen.
+reagent-name-newtonium = Newtonium
+reagent-desc-newtonium = Experimental reagent that induces heavy gravokinetic effects on users.
+reagent-physical-desc-dense = dense

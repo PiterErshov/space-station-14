@@ -584,3 +584,8 @@ entity-effect-guidebook-grant-point-light =
         [1] Causes
         *[other] cause
     } the body to emit light for { $time } seconds
+entity-effect-guidebook-force-gravity =
+    { $chance ->
+        [1] Subjects
+        *[other] subject
+    } the metabolizer to artificial gravity for { $time } seconds
